@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>売れるLP制作の教科書 | 5日間無料集中プログラム</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: #333;
+  background: #fff;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+.container { max-width: 750px; margin: 0 auto; }
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #4ecdc4 0%, #44b8e0 50%, #36a1cc 100%);
+  padding: 40px 20px 50px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before, .hero::after {
+  content: '';
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 50%;
+}
+.hero::before { top: -30px; left: -30px; width: 160px; height: 160px; }
+.hero::after { bottom: -40px; right: -20px; width: 200px; height: 200px; }
+.hero-target {
+  display: inline-block;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 8px 30px;
+  border-radius: 30px;
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+.hero-sub {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-decoration: underline;
+  text-decoration-color: rgba(255,255,255,0.5);
+  text-underline-offset: 4px;
+}
+.hero-main {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  position: relative;
+}
+.hero-main .highlight-num {
+  color: #ffe14d;
+  font-size: 42px;
+}
+.hero-main .slash-left::before { content: '\＼ '; font-size: 22px; }
+.hero-main .slash-right::after { content: ' ／'; font-size: 22px; }
+.hero-catch {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+.hero-catch .white { color: #fff; }
+.hero-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 0;
+}
+.hero-title .sell {
+  font-size: 40px;
+  font-weight: 900;
+  color: #ffe14d;
+  font-style: italic;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+.hero-title .rest {
+  font-size: 26px;
+  font-weight: 900;
+  color: #fff;
+}
+.sparkle {
+  display: inline-block;
+  animation: sparkle 1.5s ease-in-out infinite;
+}
+.sparkle::before { content: '\2726'; font-size: 14px; color: #ffe14d; margin-right: 2px; }
+.sparkle::after { content: '\2726'; font-size: 10px; color: #ffe14d; margin-left: 2px; }
+@keyframes sparkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ===== PROGRAM INFO ===== */
+.program-info {
+  background: #fff;
+  padding: 40px 20px;
+  text-align: center;
+}
+.program-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #44b8e0, #4ecdc4);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 10px 36px;
+  border-radius: 40px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 15px rgba(68,184,224,0.3);
+}
+.program-question {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  color: #e84393;
+}
+.program-desc {
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+  color: #444;
+}
+.program-desc strong { color: #44b8e0; }
+.schedule-title {
+  font-size: 28px;
+  font-weight: 900;
+  color: #44b8e0;
+  margin-bottom: 8px;
+  position: relative;
+  display: inline-block;
+}
+.schedule-title .sparkle-wrap::before,
+.schedule-title .sparkle-wrap::after {
+  content: '\2728';
+  font-size: 18px;
+}
+.schedule-dates {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.schedule-note {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  background: linear-gradient(135deg, #4ecdc4 0%, #44b8e0 100%);
+  padding: 40px 20px;
+  text-align: center;
+}
+.cta-inner {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.cta-email {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+.cta-email:focus { border-color: #44b8e0; }
+.cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(180deg, #6dd400 0%, #4cb800 50%, #3a9e00 100%);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(74,184,0,0.35), inset 0 1px 0 rgba(255,255,255,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  line-height: 1.4;
+}
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(74,184,0,0.45), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+.cta-btn .play-icon {
+  width: 40px;
+  height: 40px;
+  background: #ffe14d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.cta-btn .play-icon::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 8px 0 8px 14px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 3px;
+}
+.cta-note {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #666;
+  text-align: left;
+  line-height: 1.7;
+}
+.cta-note strong { display: block; margin-bottom: 4px; font-size: 13px; color: #555; }
+
+/* ===== BONUS ===== */
+.bonus-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff;
+}
+.bonus-lead {
+  font-size: 18px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 8px;
+}
+.bonus-headline {
+  font-size: 24px;
+  font-weight: 900;
+  color: #e84393;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.bonus-sub {
+  font-size: 28px;
+  font-weight: 900;
+  color: #44b8e0;
+  margin-bottom: 8px;
+}
+.bonus-big {
+  font-size: 48px;
+  font-weight: 900;
+  color: #e84393;
+  margin-bottom: 30px;
+  position: relative;
+  display: inline-block;
+}
+.bonus-big::before {
+  content: '\300A';
+  font-size: 36px;
+  color: #ffc107;
+  margin-right: 4px;
+}
+.bonus-big::after {
+  content: '\300B';
+  font-size: 36px;
+  color: #ffc107;
+  margin-left: 4px;
+}
+
+/* -- Bonus Card (image-style banner) -- */
+.bonus-banner {
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border: 3px solid #44b8e0;
+  position: relative;
+}
+.bonus-banner-inner {
+  display: flex;
+  align-items: stretch;
+  min-height: 160px;
+}
+.bonus-banner-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 12px;
+  min-width: 90px;
+  position: relative;
+  z-index: 2;
+}
+.bonus-badge-wrap {
+  background: linear-gradient(135deg, #2980b9, #1a6fa0);
+  border-radius: 12px;
+  padding: 8px 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+.bonus-badge-label {
+  color: #ffd700;
+  font-size: 13px;
+  font-weight: 700;
+  display: block;
+  line-height: 1.2;
+}
+.bonus-badge-num {
+  color: #ffd700;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1;
+  display: block;
+}
+.bonus-laurel {
+  color: #c8a84e;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 2px;
+}
+.bonus-banner-content {
+  flex: 1;
+  padding: 20px 20px 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+.bonus-banner-small {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+.bonus-banner-big {
+  font-size: 26px;
+  font-weight: 900;
+  color: #e84393;
+  line-height: 1.3;
+}
+.bonus-banner-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+.bonus-banner-icon img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+  border-radius: 12px;
+}
+
+/* Bonus card gradient backgrounds */
+.bonus-bg-1 { background: linear-gradient(135deg, #e8f4fd 0%, #d4e8f9 40%, #c8d8f0 100%); }
+.bonus-bg-2 { background: linear-gradient(135deg, #fce4ec 0%, #f8d7e8 40%, #f0c8d8 100%); }
+.bonus-bg-3 { background: linear-gradient(135deg, #fff8e1 0%, #fff0c0 40%, #ffe8a0 100%); }
+.bonus-bg-4 { background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 40%, #a5d6a7 100%); }
+.bonus-bg-5 { background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 40%, #ce93d8 100%); }
+
+.bonus-download {
+  font-size: 24px;
+  font-weight: 900;
+  color: #333;
+  margin: 30px 0 10px;
+  line-height: 1.6;
+}
+
+/* ===== FEATURES ===== */
+.features-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff;
+}
+.features-title-main {
+  font-size: 34px;
+  font-weight: 900;
+  color: #44b8e0;
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+.features-title-main .sell-text {
+  font-style: italic;
+  color: #1a8a9a;
+}
+.features-title-sub {
+  font-size: 36px;
+  font-weight: 900;
+  color: #44b8e0;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border: 2px solid #e0f2f7;
+}
+.feature-card-header {
+  background: linear-gradient(135deg, #44b8e0, #3a9fd4);
+  padding: 20px;
+  text-align: center;
+}
+.feature-card-header .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.2);
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 30px;
+  padding: 4px 16px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.feature-card-header .badge .icon {
+  width: 22px;
+  height: 22px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+.feature-card-header h3 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+/* Feature illustration area */
+.feature-illustration {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.feature-illust-bg1 {
+  background: linear-gradient(180deg, #e3f2fd 0%, #bbdefb 50%, #e8f5e9 100%);
+}
+.feature-illust-bg2 {
+  background: linear-gradient(180deg, #fce4ec 0%, #f8bbd0 50%, #fff3e0 100%);
+}
+.feature-illust-bg3 {
+  background: linear-gradient(180deg, #e8f5e9 0%, #c8e6c9 50%, #e3f2fd 100%);
+}
+
+.feature-card-body {
+  padding: 24px 20px;
+  text-align: left;
+  font-size: 16px;
+  line-height: 2;
+  color: #444;
+}
+
+/* ===== INSTRUCTOR ===== */
+.instructor-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: #f9f9f9;
+}
+.instructor-title {
+  font-size: 36px;
+  font-weight: 900;
+  color: #e84393;
+  margin-bottom: 30px;
+}
+.instructor-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.instructor-header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.instructor-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.instructor-info .role {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+  line-height: 1.6;
+}
+.instructor-info .name {
+  font-size: 28px;
+  font-weight: 900;
+  color: #333;
+}
+.instructor-info .name-reading {
+  font-size: 13px;
+  color: #888;
+}
+.instructor-bio {
+  font-size: 15px;
+  line-height: 2;
+  color: #444;
+}
+.instructor-bio p { margin-bottom: 16px; }
+.instructor-achievements {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+.instructor-achievements h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 8px;
+}
+.instructor-achievements li {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+  list-style: disc;
+  margin-left: 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #333;
+  color: #aaa;
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+.footer a { color: #aaa; text-decoration: underline; }
+.footer a:hover { color: #fff; }
+.footer-links { margin-bottom: 8px; }
+.footer-links a { margin: 0 8px; }
+
+/* ===== FLOATING CTA ===== */
+.floating-cta {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+}
+.floating-cta a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, #6dd400, #3a9e00);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(74,184,0,0.4);
+  transition: transform 0.2s;
+  line-height: 1.3;
+}
+.floating-cta a:hover { transform: scale(1.05); }
+.floating-cta .play-sm {
+  width: 28px;
+  height: 28px;
+  background: #ffe14d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.floating-cta .play-sm::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 5px 0 5px 9px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 2px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .hero-main { font-size: 22px; }
+  .hero-main .highlight-num { font-size: 34px; }
+  .hero-catch { font-size: 20px; }
+  .hero-title .sell { font-size: 32px; }
+  .hero-title .rest { font-size: 20px; }
+  .program-badge { font-size: 17px; padding: 8px 24px; }
+  .program-question { font-size: 17px; }
+  .bonus-big { font-size: 36px; }
+  .bonus-banner-big { font-size: 20px; }
+  .bonus-banner-small { font-size: 13px; }
+  .bonus-banner-icon { right: 5px; }
+  .bonus-banner-icon img { width: 100px; height: 100px; }
+  .features-title-main { font-size: 26px; }
+  .features-title-sub { font-size: 28px; }
+  .feature-card-header h3 { font-size: 20px; }
+  .feature-illustration { height: 180px; }
+  .cta-btn { font-size: 18px; padding: 16px; }
+  .instructor-header { justify-content: center; text-align: center; }
+  .instructor-info { text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-target">案件単価に悩むWebデザイナーの方へ</div>
+    <p class="hero-sub">デザインセンス・営業経験がなくてもOK!!</p>
+    <p class="hero-main">
+      <span class="slash-left slash-right">たった<span class="highlight-num">5</span>つのテンプレートで</span>
+    </p>
+    <div class="hero-catch">
+      <span class="white">クライアントから「お願いします！」を引き出す！</span>
+    </div>
+    <div class="hero-title">
+      <span class="sparkle"><span class="sell">売れる!</span></span>
+      <span class="rest">LP制作の教科書</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROGRAM INFO ===== -->
+<section class="program-info">
+  <div class="container">
+    <div class="program-badge">5日間無料集中プログラム</div>
+    <p class="program-question">
+      「安くしてほしい...」「他と比較します...」<br>
+      と言われない高単価LP受注の秘密とは？
+    </p>
+    <p class="program-desc">
+      「その場で受注できる<strong>"即決提案スライド"</strong>」<br>
+      を5日間で構築する無料トレーニングに<br>
+      今すぐ登録してください。
+    </p>
+    <div class="schedule-title">
+      <span class="sparkle-wrap">開催スケジュール</span>
+    </div>
+    <p class="schedule-dates">5月19日(月)〜5月23日(金)のうち5日間</p>
+    <p class="schedule-note">※録画も公開されます※</p>
+  </div>
+</section>
+
+<!-- ===== CTA 1 ===== -->
+<section class="cta-section" id="cta">
+  <div class="cta-inner">
+    <input type="email" class="cta-email" placeholder="メールアドレスを入力してください">
+    <button class="cta-btn" type="button">
+      <span class="play-icon"></span>
+      <span>あなただけの売れる！<br>LP制作テンプレを手に入れる</span>
+    </button>
+    <div class="cta-note">
+      <strong>【確認事項】</strong>
+      「****@icloud.com」や携帯電話各社のキャリアメールでは受信できない場合がありますので
+      Gmailなどのフリーメールアドレスでのご登録をお願いいたします。案内メールが確認できない場合は、迷惑フォルダもご確認ください。
+    </div>
+  </div>
+</section>
+
+<!-- ===== BONUS ===== -->
+<section class="bonus-section">
+  <div class="container">
+    <p class="bonus-lead">LINEグループ参加で全員もらえる!!</p>
+    <p class="bonus-headline">今すぐ初めて月50万円を達成する!!</p>
+    <p class="bonus-sub">LP制作スタートセット</p>
+    <div class="bonus-big">5大特典</div>
+
+    <!-- 特典1: ポートフォリオ (磁石+人アイコン) -->
+    <div class="bonus-banner">
+      <div class="bonus-banner-inner bonus-bg-1">
+        <div class="bonus-banner-left">
+          <div class="bonus-badge-wrap">
+            <span class="bonus-badge-label">特典</span>
+            <span class="bonus-badge-num">1</span>
+          </div>
+          <div class="bonus-laurel">&#127811; &#127811;</div>
+        </div>
+        <div class="bonus-banner-content">
+          <p class="bonus-banner-small">クライアント獲得率80%超えの</p>
+          <p class="bonus-banner-big">刺さるポートフォリオ<br>作成セミナー動画</p>
+        </div>
+        <div class="bonus-banner-icon">
+          <img src="images/bonus1.png" alt="ポートフォリオ作成セミナー" width="130" height="130">
+        </div>
+      </div>
+    </div>
+
+    <!-- 特典2: 営業テンプレ (人+ラップトップ) -->
+    <div class="bonus-banner">
+      <div class="bonus-banner-inner bonus-bg-2">
+        <div class="bonus-banner-left">
+          <div class="bonus-badge-wrap">
+            <span class="bonus-badge-label">特典</span>
+            <span class="bonus-badge-num">2</span>
+          </div>
+          <div class="bonus-laurel">&#127811; &#127811;</div>
+        </div>
+        <div class="bonus-banner-content">
+          <p class="bonus-banner-small">月商100万円超えのデザイナーが実践する</p>
+          <p class="bonus-banner-big">高単価案件を掴む<br>営業11の打ち手</p>
+        </div>
+        <div class="bonus-banner-icon">
+          <img src="images/bonus2.png" alt="営業11の打ち手" width="130" height="130">
+        </div>
+      </div>
+    </div>
+
+    <!-- 特典3: 提案書テンプレート (ドキュメント+ハート) -->
+    <div class="bonus-banner">
+      <div class="bonus-banner-inner bonus-bg-3">
+        <div class="bonus-banner-left">
+          <div class="bonus-badge-wrap">
+            <span class="bonus-badge-label">特典</span>
+            <span class="bonus-badge-num">3</span>
+          </div>
+          <div class="bonus-laurel">&#127811; &#127811;</div>
+        </div>
+        <div class="bonus-banner-content">
+          <p class="bonus-banner-small">50万円以上の案件でも即決される</p>
+          <p class="bonus-banner-big">共感ストーリー型<br>提案書テンプレート</p>
+        </div>
+        <div class="bonus-banner-icon">
+          <img src="images/bonus3.png" alt="提案書テンプレート" width="130" height="130">
+        </div>
+      </div>
+    </div>
+
+    <!-- 特典4: ロードマップ (グラフ+コイン) -->
+    <div class="bonus-banner">
+      <div class="bonus-banner-inner bonus-bg-4">
+        <div class="bonus-banner-left">
+          <div class="bonus-badge-wrap">
+            <span class="bonus-badge-label">特典</span>
+            <span class="bonus-badge-num">4</span>
+          </div>
+          <div class="bonus-laurel">&#127811; &#127811;</div>
+        </div>
+        <div class="bonus-banner-content">
+          <p class="bonus-banner-small">初案件から月100万円までの</p>
+          <p class="bonus-banner-big">月50万円<br>達成ロードマップ</p>
+        </div>
+        <div class="bonus-banner-icon">
+          <img src="images/bonus4.png" alt="達成ロードマップ" width="130" height="130">
+        </div>
+      </div>
+    </div>
+
+    <!-- 特典5: LP制作3ステップ (モニター+SNSアイコン) -->
+    <div class="bonus-banner">
+      <div class="bonus-banner-inner bonus-bg-5">
+        <div class="bonus-banner-left">
+          <div class="bonus-badge-wrap">
+            <span class="bonus-badge-label">特典</span>
+            <span class="bonus-badge-num">5</span>
+          </div>
+          <div class="bonus-laurel">&#127811; &#127811;</div>
+        </div>
+        <div class="bonus-banner-content">
+          <p class="bonus-banner-small">実績ゼロから月50万円を達成させた</p>
+          <p class="bonus-banner-big">LP制作<br>3ステップ解説動画</p>
+        </div>
+        <div class="bonus-banner-icon">
+          <img src="images/bonus5.png" alt="LP制作3ステップ解説動画" width="130" height="130">
+        </div>
+      </div>
+    </div>
+
+    <p class="bonus-download">全部まとめて<br>ダウンロードしてください</p>
+  </div>
+</section>
+
+<!-- ===== CTA 2 ===== -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <input type="email" class="cta-email" placeholder="メールアドレスを入力してください">
+    <button class="cta-btn" type="button">
+      <span class="play-icon"></span>
+      <span>あなただけの売れる！<br>LP制作テンプレを手に入れる</span>
+    </button>
+    <div class="cta-note">
+      <strong>【確認事項】</strong>
+      「****@icloud.com」や携帯電話各社のキャリアメールでは受信できない場合がありますので
+      Gmailなどのフリーメールアドレスでのご登録をお願いいたします。案内メールが確認できない場合は、迷惑フォルダもご確認ください。
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features-section">
+  <div class="container">
+    <p class="features-title-main"><span class="sell-text">売れる!</span> LP制作の教科書</p>
+    <div class="features-title-sub">&#10024; 3つの特徴 &#10024;</div>
+
+    <!-- Feature 1: テンプレート (パズル) -->
+    <div class="feature-card">
+      <div class="feature-card-header">
+        <div class="badge"><span class="icon">&#9673;</span> 特徴1</div>
+        <h3>デザインセンス不要！<br>テンプレートに当てはめるだけ！</h3>
+      </div>
+      <div class="feature-illustration feature-illust-bg1">
+        <svg width="260" height="200" viewBox="0 0 260 200" fill="none">
+          <!-- Puzzle pieces -->
+          <rect x="30" y="40" width="60" height="60" rx="6" fill="#5dade2" opacity="0.9"/>
+          <path d="M90 55 C95 55 95 45 100 45 C105 45 105 55 110 55" stroke="#5dade2" stroke-width="4" fill="#5dade2"/>
+          <rect x="90" y="40" width="60" height="60" rx="6" fill="#48c9b0" opacity="0.9"/>
+          <rect x="30" y="100" width="60" height="60" rx="6" fill="#f39c12" opacity="0.9"/>
+          <!-- Floating puzzle piece -->
+          <g transform="translate(170, 80) rotate(-15)">
+            <rect width="55" height="55" rx="6" fill="#e74c3c" opacity="0.85"/>
+            <path d="M0 18 C-5 18 -5 28 -10 28 C-15 28 -15 18 -20 18" stroke="#e74c3c" stroke-width="3" fill="none"/>
+          </g>
+          <!-- Hand -->
+          <path d="M200 130 Q210 110 220 100 Q225 95 228 100 L230 120 Q232 130 225 135 L210 145 Q200 150 195 145Z" fill="#fdebd0" stroke="#e8c39e" stroke-width="1"/>
+          <!-- Sparkles -->
+          <circle cx="160" cy="35" r="4" fill="#f1c40f" opacity="0.7"/>
+          <circle cx="220" cy="55" r="3" fill="#e74c3c" opacity="0.5"/>
+          <circle cx="40" cy="155" r="3" fill="#5dade2" opacity="0.5"/>
+          <!-- Text lines on puzzle -->
+          <rect x="40" y="60" width="35" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+          <rect x="40" y="68" width="25" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+          <rect x="100" y="60" width="35" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+          <rect x="100" y="68" width="25" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+          <rect x="40" y="120" width="35" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+          <rect x="40" y="128" width="25" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+        </svg>
+      </div>
+      <div class="feature-card-body">
+        <p>デザイン初心者でも「欲しい」を引き出す<br>
+        LPの構成が3日間で構築できる！</p>
+        <p>成果実証済みのテンプレートに当てはめるだけ！</p>
+      </div>
+    </div>
+
+    <!-- Feature 2: 即受注 (握手) -->
+    <div class="feature-card">
+      <div class="feature-card-header">
+        <div class="badge"><span class="icon">&#9673;</span> 特徴2</div>
+        <h3>「高いです」「考えさせてください」<br>と言われず即受注できる！</h3>
+      </div>
+      <div class="feature-illustration feature-illust-bg2">
+        <svg width="260" height="200" viewBox="0 0 260 200" fill="none">
+          <!-- Two people shaking hands -->
+          <!-- Person 1 -->
+          <circle cx="80" cy="50" r="22" fill="#5dade2"/>
+          <circle cx="80" cy="45" r="10" fill="#fdebd0"/>
+          <path d="M60 85 C60 70 68 62 80 62 C92 62 100 70 100 85 L100 110 L60 110Z" fill="#5dade2"/>
+          <!-- Person 2 -->
+          <circle cx="180" cy="50" r="22" fill="#e84393"/>
+          <circle cx="180" cy="45" r="10" fill="#fdebd0"/>
+          <path d="M160 85 C160 70 168 62 180 62 C192 62 200 70 200 85 L200 110 L160 110Z" fill="#e84393"/>
+          <!-- Handshake -->
+          <path d="M100 95 L120 100 L140 95 L160 100" stroke="#fdebd0" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M118 96 L142 96" stroke="#e8c39e" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <!-- Contract / document -->
+          <rect x="110" y="120" width="40" height="50" rx="4" fill="#fff" stroke="#ddd" stroke-width="1.5"/>
+          <rect x="116" y="128" width="28" height="2.5" rx="1" fill="#bdc3c7"/>
+          <rect x="116" y="134" width="22" height="2.5" rx="1" fill="#bdc3c7"/>
+          <rect x="116" y="140" width="25" height="2.5" rx="1" fill="#bdc3c7"/>
+          <circle cx="130" cy="158" r="6" fill="#27ae60" opacity="0.8"/>
+          <path d="M127 158 L129 160 L133 156" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- Sparkles -->
+          <path d="M130 30 L132 36 L138 38 L132 40 L130 46 L128 40 L122 38 L128 36Z" fill="#f1c40f"/>
+          <path d="M45 100 L46 103 L49 104 L46 105 L45 108 L44 105 L41 104 L44 103Z" fill="#f1c40f" opacity="0.6"/>
+          <path d="M215 90 L216 93 L219 94 L216 95 L215 98 L214 95 L211 94 L214 93Z" fill="#f1c40f" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="feature-card-body">
+        <p>クライアントの課題に沿った提案が構築できるので"その場"でお返事をいただけます。</p>
+        <p>この提案スライドを構築できたら、お返事待ちの良くないドキドキ期間もなくなります。</p>
+        <p>そして、「もっと値下げした方がいいかも」という価格設定の迷いから解放されます！</p>
+      </div>
+    </div>
+
+    <!-- Feature 3: ノーコード (PC+笑顔) -->
+    <div class="feature-card">
+      <div class="feature-card-header">
+        <div class="badge"><span class="icon">&#9673;</span> 特徴3</div>
+        <h3>コーディングが苦手でも大丈夫！<br>ノーコードツールでOK！</h3>
+      </div>
+      <div class="feature-illustration feature-illust-bg3">
+        <svg width="260" height="200" viewBox="0 0 260 200" fill="none">
+          <!-- Laptop -->
+          <rect x="50" y="50" width="100" height="70" rx="6" fill="#34495e"/>
+          <rect x="55" y="55" width="90" height="58" rx="3" fill="#e8f8f5"/>
+          <!-- Screen content - drag and drop blocks -->
+          <rect x="62" y="62" width="30" height="14" rx="3" fill="#5dade2"/>
+          <rect x="62" y="80" width="30" height="14" rx="3" fill="#48c9b0"/>
+          <rect x="62" y="98" width="30" height="10" rx="3" fill="#f39c12" opacity="0.7"/>
+          <rect x="98" y="62" width="40" height="44" rx="3" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1"/>
+          <rect x="103" y="68" width="30" height="3" rx="1.5" fill="#bdc3c7"/>
+          <rect x="103" y="75" width="25" height="3" rx="1.5" fill="#bdc3c7"/>
+          <rect x="103" y="82" width="28" height="3" rx="1.5" fill="#bdc3c7"/>
+          <rect x="103" y="92" width="20" height="8" rx="3" fill="#27ae60"/>
+          <!-- Laptop base -->
+          <rect x="40" y="120" width="120" height="5" rx="2.5" fill="#95a5a6"/>
+          <!-- Person (happy) -->
+          <circle cx="200" cy="70" r="24" fill="url(#happy3)"/>
+          <circle cx="200" cy="65" r="12" fill="#fdebd0"/>
+          <!-- Smile -->
+          <path d="M194 68 Q200 74 206 68" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <circle cx="196" cy="63" r="1.5" fill="#333"/>
+          <circle cx="204" cy="63" r="1.5" fill="#333"/>
+          <path d="M176 100 C176 88 186 80 200 80 C214 80 224 88 224 100 L224 150 L176 150Z" fill="url(#happy3b)"/>
+          <!-- Thumbs up -->
+          <circle cx="225" cy="120" r="15" fill="#f1c40f" opacity="0.2"/>
+          <path d="M220 125 L220 115 L224 110 Q226 108 228 110 L228 118 L235 118 Q238 118 238 121 L236 130 Q235 133 232 133 L223 133 Q220 133 220 130Z" fill="#fdebd0" stroke="#e8c39e" stroke-width="1"/>
+          <!-- Sparkles & symbols -->
+          <path d="M170 40 L172 46 L178 48 L172 50 L170 56 L168 50 L162 48 L168 46Z" fill="#e74c3c" opacity="0.5"/>
+          <path d="M235 50 L236.5 54 L240.5 55.5 L236.5 57 L235 61 L233.5 57 L229.5 55.5 L233.5 54Z" fill="#5dade2" opacity="0.5"/>
+          <text x="65" y="72" font-size="7" fill="#fff" font-weight="bold">Hero</text>
+          <text x="65" y="90" font-size="7" fill="#fff" font-weight="bold">CTA</text>
+          <defs>
+            <linearGradient id="happy3" x1="176" y1="46" x2="224" y2="94">
+              <stop offset="0%" stop-color="#a569bd"/>
+              <stop offset="100%" stop-color="#8e44ad"/>
+            </linearGradient>
+            <linearGradient id="happy3b" x1="176" y1="80" x2="224" y2="150">
+              <stop offset="0%" stop-color="#d2b4de"/>
+              <stop offset="100%" stop-color="#bb8fce"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="feature-card-body">
+        <p>売れるLPに必要なのは、感情に訴えかける「構成」と「言葉」。</p>
+        <p>美しいコードやキレイなアニメーションは必要なし！</p>
+        <p>ノーコードツールが使えれば簡単に作れるLPです！</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA 3 ===== -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <input type="email" class="cta-email" placeholder="メールアドレスを入力してください">
+    <button class="cta-btn" type="button">
+      <span class="play-icon"></span>
+      <span>あなただけの売れる！<br>LP制作テンプレを手に入れる</span>
+    </button>
+    <div class="cta-note">
+      <strong>【確認事項】</strong>
+      「****@icloud.com」や携帯電話各社のキャリアメールでは受信できない場合がありますので
+      Gmailなどのフリーメールアドレスでのご登録をお願いいたします。案内メールが確認できない場合は、迷惑フォルダもご確認ください。
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSTRUCTOR ===== -->
+<section class="instructor-section">
+  <div class="container">
+    <h2 class="instructor-title">講師紹介</h2>
+    <div class="instructor-card">
+      <div class="instructor-header">
+        <div class="instructor-photo">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="60" fill="url(#instBg)"/>
+            <circle cx="60" cy="45" r="18" fill="#fdebd0"/>
+            <path d="M60 30 Q50 28 48 35 Q46 42 50 45 L70 45 Q74 42 72 35 Q70 28 60 30Z" fill="#4a3728"/>
+            <circle cx="54" cy="43" r="2" fill="#333"/>
+            <circle cx="66" cy="43" r="2" fill="#333"/>
+            <path d="M55 50 Q60 54 65 50" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <path d="M38 78 C38 66 48 58 60 58 C72 58 82 66 82 78 L82 100 Q82 105 77 108 L43 108 Q38 105 38 100Z" fill="#5dade2"/>
+            <rect x="50" y="58" width="20" height="8" rx="2" fill="#fff"/>
+            <path d="M55 62 L60 66 L65 62" stroke="#5dade2" stroke-width="1.5" fill="none"/>
+            <!-- Glasses -->
+            <circle cx="53" cy="43" r="6" stroke="#7f8c8d" stroke-width="1.5" fill="none"/>
+            <circle cx="67" cy="43" r="6" stroke="#7f8c8d" stroke-width="1.5" fill="none"/>
+            <line x1="59" y1="43" x2="61" y2="43" stroke="#7f8c8d" stroke-width="1.5"/>
+            <defs>
+              <linearGradient id="instBg" x1="0" y1="0" x2="120" y2="120">
+                <stop offset="0%" stop-color="#e3f2fd"/>
+                <stop offset="100%" stop-color="#bbdefb"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="instructor-info">
+          <p class="role">「売れるLP制作テンプレート」開発者<br>株式会社DesignLab 代表取締役</p>
+          <p class="name">田中 翔太</p>
+          <p class="name-reading">（たなか しょうた）</p>
+        </div>
+      </div>
+      <div class="instructor-bio">
+        <p>Webデザイナーとして独立するもまったく案件が取れず、アルバイトを掛け持ちする日々。</p>
+        <p>「このままではイカン！」と一念発起し、ただキレイなデザインを作るだけのWebデザインから脱却。クライアントの売上に直結する「売れるLP」の制作メソッドを確立。</p>
+        <p>人柄・共感・課題解決をベースとした独自の提案手法を開発する。</p>
+        <p>そして実績ゼロ、経験ゼロの状態から、6ヶ月で月商100万円を達成。</p>
+        <p>そのノウハウを運営する講座の受講生に伝え、総売上が2億円を突破！！</p>
+        <p>今は、良いデザインスキルを持っているのに「営業苦手」「単価が上げられない」と埋もれてしまっているデザイナーの良さを世の中に届けて活躍していける仕組みづくりのプロデュースをしている。</p>
+      </div>
+      <div class="instructor-achievements">
+        <h4>＜その他の実績＞</h4>
+        <ul>
+          <li>2023年出版 Amazon 5部門1位を獲得</li>
+          <li>受講生の平均案件単価が3倍にアップ</li>
+          <li>累計500名以上のデザイナーを指導</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA 4 (FINAL) ===== -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <input type="email" class="cta-email" placeholder="メールアドレスを入力してください">
+    <button class="cta-btn" type="button">
+      <span class="play-icon"></span>
+      <span>あなただけの売れる！<br>LP制作テンプレを手に入れる</span>
+    </button>
+    <div class="cta-note">
+      <strong>【確認事項】</strong>
+      「****@icloud.com」や携帯電話各社のキャリアメールでは受信できない場合がありますので
+      Gmailなどのフリーメールアドレスでのご登録をお願いいたします。案内メールが確認できない場合は、迷惑フォルダもご確認ください。
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">プライバシーポリシー</a> | <a href="#">特定商取引法に基づく表記</a>
+  </div>
+  <p>Copyright 2025 株式会社DesignLab All Rights Reserved.</p>
+</footer>
+
+<!-- ===== FLOATING CTA ===== -->
+<div class="floating-cta">
+  <a href="#cta">
+    <span class="play-sm"></span>
+    <span>あなただけの売れる！<br>LP制作テンプレを手に入れる</span>
+  </a>
+</div>
+
+</body>
+</html>
